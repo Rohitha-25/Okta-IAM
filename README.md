@@ -5,7 +5,7 @@ This repository documents practical experiments, configurations, API integration
 #### 🛠️ Hands-on Learnings
 ##### 1. Okta Dashboard & Identity Administration
 Explored the Okta Admin Console and its identity management capabilities.
-```
+
 Topics covered:
 - Okta organization setup and administration.
 - User creation and profile management.
@@ -15,23 +15,21 @@ Topics covered:
 - OAuth 2.0 scopes and grant types.
 - Access token generation and validation concepts.
 - API testing and authentication using Postman.
-```
 
 ##### 2. OAuth 2.0 & OpenID Connect (OIDC)
 Practiced application authentication and API authorization using Okta.
-```
+
 Key learnings:
-Configured OIDC application integrations.
-Explored Authorization Code flow.
-Tested OAuth 2.0 token requests using Postman.
-Worked with access tokens, scopes, and authorization server rules.
-Explored client authentication methods, including client secrets and private_key_jwt.
-Investigated authentication and token-related errors during integration.
-```
+- Configured OIDC application integrations.
+- Explored Authorization Code flow.
+- Tested OAuth 2.0 token requests using Postman.
+- Worked with access tokens, scopes, and authorization server rules.
+- Explored client authentication methods, including client secrets and private_key_jwt.
+- Investigated authentication and token-related errors during integration.
 
 ##### 3. Okta Workflows
 Explored Okta Workflows to understand low-code identity automation and integration with external services.
-```
+
 Topics covered:
 - Workflow Console and flow configuration.
 - Event-driven workflow triggers.
@@ -41,7 +39,6 @@ Topics covered:
 - Custom API Actions for invoking REST APIs.
 - OAuth connections for API authentication.
 - Key management and secure client authentication.
-```
 
 ##### 📌 Project Note
 This is a self-directed hands-on learning project carried out in an Okta development/free-tier environment. It documents practical experimentation and learning rather than a production enterprise deployment.
